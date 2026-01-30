@@ -1,7 +1,6 @@
 Ingredients:
 - 2 avocados
-- 1/4 *mild* anaheim pepper
-- 1 small onion
+- 1/4 *mild* anaheim pepper (could also use diced jalapeños, habaneros, red or yellow bell peppers or roasted poblano peppers)
 - 1 lime
 - 2 tsp salt
 
